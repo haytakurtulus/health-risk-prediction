@@ -10,6 +10,20 @@ Zeki Sistemlere Giriş dersi için geliştirdiğimiz bir makine öğrenmesi ve k
 - **Model karşılaştırma:** Logistic Regression, Random Forest, XGBoost ve SVM modellerinin test metrikleri ve global SHAP önem sıralamaları.
 - **Veritabanı ve SQL raporlama:** Tablolardaki kayıtların incelenmesi ve hazır SQL sorgularıyla raporlama.
 
+## Ekran görüntüleri
+
+**Yeni hasta risk analizi:** Tahmin edilen risk ve bu hastanın sonucunu en çok etkileyen faktörler
+
+![Yeni hasta risk analizi](Docs/screenshots/1_risk_analizi.png)
+
+**Model karşılaştırma:** Dört algoritmanın test metrikleri, ROC eğrileri ve confusion matrix
+
+![Model karşılaştırma](Docs/screenshots/2_model_karsilastirma.png)
+
+**Veritabanı ve SQL raporlama**
+
+![Veritabanı ve SQL raporlama](Docs/screenshots/3_veritabani_sql.png)
+
 ## Sonuçlar
 
 Veri her iki görevde de %70 eğitim, %15 doğrulama ve %15 test olarak bölündü. Modeller doğrulama kümesindeki ROC-AUC değerine göre seçildi, test kümesi seçime katılmadı. Aşağıda en iyi modelin (her iki görevde de XGBoost) test sonuçları var:
