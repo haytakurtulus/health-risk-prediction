@@ -1,0 +1,72 @@
+{
+  "task_type": "diabetes",
+  "model_name": "XGBoost",
+  "model_version": "v20261209_150908",
+  "run_id": 14,
+  "shap_unit": "log-odds",
+  "sample_size": 1500,
+  "beeswarm_path": "Docs/figures/diabetes_shap_beeswarm.png",
+  "bar_path": "Docs/figures/diabetes_shap_bar.png",
+  "top_features": [
+    {
+      "rank": 1,
+      "feature": "HbA1c (%)",
+      "raw_feature": "hba1c_level",
+      "mean_abs_shap": 2.4285
+    },
+    {
+      "rank": 2,
+      "feature": "Kan Şekeri (mg/dL)",
+      "raw_feature": "blood_glucose_level",
+      "mean_abs_shap": 1.6472
+    },
+    {
+      "rank": 3,
+      "feature": "Yaş (yıl)",
+      "raw_feature": "age",
+      "mean_abs_shap": 0.6563
+    },
+    {
+      "rank": 4,
+      "feature": "BMI",
+      "raw_feature": "bmi",
+      "mean_abs_shap": 0.3789
+    },
+    {
+      "rank": 5,
+      "feature": "Sigara Geçmişi: Bilgi Yok",
+      "raw_feature": "smoking_history_No Info",
+      "mean_abs_shap": 0.1204
+    },
+    {
+      "rank": 6,
+      "feature": "Cinsiyet: Erkek",
+      "raw_feature": "sex_Male",
+      "mean_abs_shap": 0.1158
+    },
+    {
+      "rank": 7,
+      "feature": "Hipertansiyon: Yok",
+      "raw_feature": "hypertension_0",
+      "mean_abs_shap": 0.1128
+    },
+    {
+      "rank": 8,
+      "feature": "Kalp Hastalığı Öyküsü: Yok",
+      "raw_feature": "heart_disease_0",
+      "mean_abs_shap": 0.0964
+    },
+    {
+      "rank": 9,
+      "feature": "Sigara Geçmişi: Şu An İçmiyor",
+      "raw_feature": "smoking_history_not current",
+      "mean_abs_shap": 0.0091
+    },
+    {
+      "rank": 10,
+      "feature": "Sigara Geçmişi: Aktif İçici",
+      "raw_feature": "smoking_history_current",
+      "mean_abs_shap": 0.0085
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "task_type": "cardiovascular",
+  "model_name": "XGBoost",
+  "model_version": "v20261209_150908",
+  "run_id": 6,
+  "shap_unit": "log-odds",
+  "sample_size": 1500,
+  "beeswarm_path": "Docs/figures/cardiovascular_shap_beeswarm.png",
+  "bar_path": "Docs/figures/cardiovascular_shap_bar.png",
+  "top_features": [
+    {
+      "rank": 1,
+      "feature": "Sistolik Tansiyon",
+      "raw_feature": "ap_hi",
+      "mean_abs_shap": 0.8301
+    },
+    {
+      "rank": 2,
+      "feature": "Yaş (yıl)",
+      "raw_feature": "age",
+      "mean_abs_shap": 0.2585
+    },
+    {
+      "rank": 3,
+      "feature": "Kolesterol: Yüksek",
+      "raw_feature": "cholesterol_3",
+      "mean_abs_shap": 0.1086
+    },
+    {
+      "rank": 4,
+      "feature": "Kolesterol: Normal",
+      "raw_feature": "cholesterol_1",
+      "mean_abs_shap": 0.1031
+    },
+    {
+      "rank": 5,
+      "feature": "Diyastolik Tansiyon",
+      "raw_feature": "ap_lo",
+      "mean_abs_shap": 0.0773
+    },
+    {
+      "rank": 6,
+      "feature": "Fiziksel Aktivite: Hayır",
+      "raw_feature": "active_0",
+      "mean_abs_shap": 0.0684
+    },
+    {
+      "rank": 7,
+      "feature": "BMI",
+      "raw_feature": "bmi",
+      "mean_abs_shap": 0.0613
+    },
+    {
+      "rank": 8,
+      "feature": "Kilo (kg)",
+      "raw_feature": "weight_kg",
+      "mean_abs_shap": 0.0519
+    },
+    {
+      "rank": 9,
+      "feature": "Boy (cm)",
+      "raw_feature": "height_cm",
+      "mean_abs_shap": 0.0222
+    },
+    {
+      "rank": 10,
+      "feature": "Alkol: Hayır",
+      "raw_feature": "alco_0",
+      "mean_abs_shap": 0.0211
+    }
+  ]
+}

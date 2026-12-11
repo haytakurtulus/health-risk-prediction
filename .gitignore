@@ -1,0 +1,7 @@
+# Sanal ortam ve Python önbellekleri
+.venv/
+__pycache__/
+*.py[cod]
+
+# Ders raporu (repoda tutulmuyor)
+Proje_Raporu.*
